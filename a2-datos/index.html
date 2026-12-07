@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Factory - Mini Clicker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">CF</span>
+        <div>
+          <p>Cookie Factory</p>
+          <strong>Turno de producción</strong>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btnGuardar" class="secondary-button" type="button">Guardar</button>
+        <button id="btnReiniciar" class="icon-button" type="button" aria-label="Reiniciar partida">↻</button>
+      </div>
+    </header>
+
+    <section class="layout">
+      <section class="production" aria-label="Zona de producción">
+        <div class="counter">
+          <span class="counter-icon">🍪</span>
+          <div>
+            <strong id="galletasActuales">0</strong>
+            <span>galletas</span>
+          </div>
+        </div>
+
+        <p id="produccionActual" class="production-rate">por segundo: 0</p>
+
+        <button id="btnGalleta" class="cookie-button" type="button" aria-label="Fabricar una galleta">
+          <span class="cookie-face">
+            <i class="chip chip-1"></i>
+            <i class="chip chip-2"></i>
+            <i class="chip chip-3"></i>
+            <i class="chip chip-4"></i>
+            <i class="chip chip-5"></i>
+            <i class="chip chip-6"></i>
+          </span>
+          <span class="click-plus">+1</span>
+        </button>
+
+        <div class="stats-row">
+          <div>
+            <span>Clics totales</span>
+            <strong id="clicsTotales">0</strong>
+          </div>
+          <div>
+            <span>Generadores</span>
+            <strong id="generadoresTotales">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <aside class="shop">
+        <div class="shop-heading">
+          <div>
+            <p class="eyebrow">Taller de mejoras</p>
+            <h1>Fábrica</h1>
+          </div>
+          <span id="shopCount" class="shop-count">8 mejoras</span>
+        </div>
+
+        <div id="listaGeneradores" class="generator-list"></div>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
