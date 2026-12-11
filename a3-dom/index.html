@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad 03 - DOM, Eventos y Formularios | Cookie Factory</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <span class="eyebrow">Diseño Web II · Actividad 03</span>
+        <h1>🍪 Catálogo de Generadores — Cookie Factory</h1>
+      </div>
+      <span id="contadorTarjetas" class="badge">8 generadores</span>
+    </header>
+
+    <!-- Formulario para agregar una nueva tarjeta sin recargar -->
+    <section class="panel form-panel">
+      <h2>Agregar nuevo generador</h2>
+      <form id="formGenerador" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="inputNombre">Nombre *</label>
+            <input type="text" id="inputNombre" placeholder="Ej. Nave Espacial" />
+          </div>
+          <div class="field">
+            <label for="inputCosto">Costo Base (galletas) *</label>
+            <input type="number" id="inputCosto" min="1" placeholder="Ej. 5000000" />
+          </div>
+          <div class="field">
+            <label for="inputCps">Producción (CPS) *</label>
+            <input type="number" id="inputCps" step="0.1" min="0.1" placeholder="Ej. 15000" />
+          </div>
+          <div class="field">
+            <label for="inputIcono">Ícono / Símbolo *</label>
+            <input type="text" id="inputIcono" maxlength="3" placeholder="Ej. 🚀" />
+          </div>
+          <div class="field field-full">
+            <label for="inputDescripcion">Descripción *</label>
+            <input type="text" id="inputDescripcion" placeholder="Ej. Trae galletas de otras galaxias" />
+          </div>
+        </div>
+
+        <!-- Mensaje visible de validación -->
+        <p id="mensajeValidacion" class="msg-feedback" aria-live="polite"></p>
+
+        <button type="submit" class="btn-primary">+ Agregar Tarjeta</button>
+      </form>
+    </section>
+
+    <!-- Buscador en tiempo real con evento input -->
+    <section class="search-bar">
+      <input
+        type="search"
+        id="inputBuscador"
+        placeholder="🔍 Buscar generador por nombre o descripción..."
+        autocomplete="off"
+      />
+    </section>
+
+    <!-- Contenedor vacío: las tarjetas se generan 100% con JavaScript -->
+    <section id="contenedorTarjetas" class="cards-grid" aria-label="Listado de generadores"></section>
+  </main>
+</body>
+</html>
