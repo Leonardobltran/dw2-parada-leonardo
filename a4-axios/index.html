@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad 04 - Consumo de API con Axios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Directorio de Usuarios</h1>
+      <p>Consumo asíncrono de API REST con Axios y async/await</p>
+      <div class="actions">
+        <button id="btnRecargar" type="button">Recargar usuarios</button>
+        <button id="btnSimularError" type="button" class="btn-error">Simular error</button>
+      </div>
+    </header>
+
+    <div id="estado" class="estado" role="status"></div>
+    <section id="contenedorUsuarios" class="grid-usuarios"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
