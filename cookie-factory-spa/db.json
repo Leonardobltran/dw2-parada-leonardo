@@ -1,0 +1,85 @@
+{
+  "generadores": [
+    {
+      "id": "1",
+      "nombre": "Cursor",
+      "costoBase": 15,
+      "produccionPorSegundo": 0.1,
+      "cantidadComprada": 0,
+      "icono": "🖱️",
+      "descripcion": "Un clic preciso que nunca descansa.",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Abuela",
+      "costoBase": 100,
+      "produccionPorSegundo": 1,
+      "cantidadComprada": 0,
+      "icono": "👵",
+      "descripcion": "La receta familiar, horneada con cariño.",
+      "activo": true
+    },
+    {
+      "id": "3",
+      "nombre": "Horno",
+      "costoBase": 500,
+      "produccionPorSegundo": 5,
+      "cantidadComprada": 0,
+      "icono": "♨️",
+      "descripcion": "Calor constante para tandas perfectas.",
+      "activo": true
+    },
+    {
+      "id": "4",
+      "nombre": "Granja",
+      "costoBase": 2500,
+      "produccionPorSegundo": 18,
+      "cantidadComprada": 0,
+      "icono": "🌾",
+      "descripcion": "Cultiva ingredientes frescos en casa.",
+      "activo": true
+    },
+    {
+      "id": "5",
+      "nombre": "Fábrica",
+      "costoBase": 12000,
+      "produccionPorSegundo": 65,
+      "cantidadComprada": 0,
+      "icono": "🏭",
+      "descripcion": "Líneas automatizadas a gran escala.",
+      "activo": true
+    },
+    {
+      "id": "6",
+      "nombre": "Mina",
+      "costoBase": 50000,
+      "produccionPorSegundo": 220,
+      "cantidadComprada": 0,
+      "icono": "⛏️",
+      "descripcion": "Extrae chocolate de las vetas más ricas.",
+      "activo": true
+    },
+    {
+      "id": "7",
+      "nombre": "Laboratorio",
+      "costoBase": 250000,
+      "produccionPorSegundo": 900,
+      "cantidadComprada": 0,
+      "icono": "🧪",
+      "descripcion": "Investiga nuevas fórmulas deliciosas.",
+      "activo": true
+    },
+    {
+      "id": "8",
+      "nombre": "Portal",
+      "costoBase": 1500000,
+      "produccionPorSegundo": 4200,
+      "cantidadComprada": 0,
+      "icono": "🌀",
+      "descripcion": "Importa galletas frescas desde otra dimensión.",
+      "activo": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
